@@ -1,0 +1,47 @@
+only-players: " &#FF2222▶ &fЭту команду могут использовать только игроки."
+no-permission: " &#FF2222▶ &fУ вас недостаточно прав для выполнения команды."
+activated:
+  - " &#FF7000▶ &fТитул &#FF7000успешно активирован&f, вы можете им"
+  - "   &fвоспользоваться по команде &#FF7000/tituls"
+already-owned: " &#FF2222▶ &fУ вас уже есть этот титул."
+unknown-titul: " &#FF2222▶ &fЭтот титул больше не существует."
+inventory-full: " &#FF2222▶ &fОсвободите место в инвентаре."
+title-selected: " &#FF7000▶ &fВы выбрали титул: %title%"
+title-cleared: " &#FF7000▶ &fВы сняли текущий титул."
+title-not-owned: " &#FF2222▶ &fУ вас нет доступа к этому титулу."
+custom-link:
+  - " &#00D8FF▶ &fСоздать кастомный титул можно по ссылке:"
+  - "   &#00D8FF%link%"
+custom-create:
+  no-permission: " &#FF2222▶ &fУ вас нет права на создание кастомных титулов."
+  limit-reached: " &#FF2222▶ &fВы достигли лимита кастомных титулов (&#FF7000%limit%&f)."
+  enter-name:
+    - " &#00D8FF▶ &fВведите текст вашего нового титула в чат."
+    - "   &fПоддерживаются HEX-цвета (&#FF7000&#RRGGBB&f) и &f-коды."
+    - "   &fДля отмены напишите: &#FF2222отмена"
+  cancelled: " &#FF7000▶ &fСоздание кастомного титула отменено."
+  invalid-length: " &#FF2222▶ &fДлина титула должна быть от &#FF7000%min% &fдо &#FF7000%max% &fсимволов (без учёта цветовых кодов)."
+  created: " &#00FF55▶ &fВы успешно создали кастомный титул: %title%"
+gui:
+  filter-all: "Все титулы"
+  filter-owned: "Только открытые"
+  status-selected: "&#00FF55✔ Выбран"
+  status-owned: "&#FF7000▶ Нажмите, чтобы выбрать"
+  status-locked: "&#FF2222✖ Не открыт"
+  item-lore:
+    - ""
+    - " &#FF7000&l&n▍&f Редкость: %rarity%"
+    - " &#FF7000&l&n▍&f Дата появления: &#FF7000%date%"
+    - ""
+    - " %status%"
+placeholder:
+  none: "&7Нет"
+admin:
+  usage: " &#FF7000▶ &fИспользование: &#FF7000/titulsadmin <give|take|set|clear|giveitem|reload>"
+  player-not-found: " &#FF2222▶ &fИгрок &#FF7000%player% &fне найден в сети."
+  given: " &#FF7000▶ &fИгроку &#FF7000%player% &fвыдан титул &#FF7000%title%&f."
+  taken: " &#FF7000▶ &fУ игрока &#FF7000%player% &fзабран титул &#FF7000%title%&f."
+  set: " &#FF7000▶ &fИгроку &#FF7000%player% &fустановлен титул &#FF7000%title%&f."
+  cleared: " &#FF7000▶ &fТитул игрока &#FF7000%player% &fсброшен."
+  item-given: " &#FF7000▶ &fИгроку &#FF7000%player% &fвыдана бирка титула &#FF7000%title%&f."
+  reloaded: " &#FF7000▶ &fКонфигурация &#FF7000BladeCustomTituls &fуспешно перезагружена."

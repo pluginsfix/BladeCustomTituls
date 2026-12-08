@@ -1,0 +1,78 @@
+titul:
+  link: "https://t.me/pluginsfix"
+
+tituls:
+  custom-titles-button: true
+  custom-create:
+    rarity: CUSTOM
+    max-length: 24
+    min-length: 2
+    max-per-player: 3
+    gui-title: "&#00D8FFКастомные титулы"
+    create-item:
+      material: ANVIL
+      name: "&#00FF55+ Создать личный титул"
+      lore:
+        - ""
+        - " &fНажмите, чтобы создать свой"
+        - " &fуникальный титул через чат."
+    back-item:
+      material: ARROW
+      name: "&#FF7000◀ Назад в меню"
+  custom-titles-item:
+    material: ITEM_FRAME
+    texture: ""
+    name: " &#00D8FFКастомные титулы"
+    lore:
+      - ""
+      - " &#00D8FF&l&n▍&f Здесь вы можете создать личный титул"
+      - " &#00D8FF&l&n▍&f и отследить статус своих заявок."
+      - ""
+      - " &#00D8FF▶ &fНажмите, чтобы открыть меню"
+  luckperms-suffix: true
+  suffix-priority: 1000
+  placeholders:
+    tab: "%title%"
+    board: "&#FC8800&n▍&f &fТитул: %title%"
+  tag-item:
+    material: NAME_TAG
+    name: "%name%"
+  tag-lore:
+    - ""
+    - " &#FF7000Титул"
+    - " &#FF7000&l&n▍&f Редкость: %rarity%"
+    - " &#FF7000&l&n▍&f Дата появления: &#FF7000%date%"
+    - ""
+    - "&8Особенности:"
+    - " &f– можно активировать, чтобы получить этот"
+    - "    &fтитул себе в &#FF7000/tituls&f, при нажатии на ПКМ."
+    - ""
+  gui:
+    title: "&#FF7000Титулы &8(%page%/%max_page%)"
+    size: 54
+    prev-page-slot: 45
+    next-page-slot: 53
+    clear-slot: 49
+    custom-slot: 48
+    filter-slot: 50
+    unlocked-material: NAME_TAG
+    locked-material: GRAY_DYE
+    selected-glow: true
+    prev-page-item:
+      material: ARROW
+      name: "&#FF7000◀ Предыдущая страница"
+    next-page-item:
+      material: ARROW
+      name: "&#FF7000Следующая страница ▶"
+    clear-item:
+      material: BARRIER
+      name: "&#FF2222Снять текущий титул"
+      lore:
+        - ""
+        - " &fНажмите, чтобы убрать активный титул."
+    filter-item:
+      material: HOPPER
+      name: "&#00D8FFФильтр: %filter%"
+      lore:
+        - ""
+        - " &fНажмите, чтобы переключить режим показа."

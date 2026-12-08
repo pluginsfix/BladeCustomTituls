@@ -1,0 +1,32 @@
+name: BladeCustomTituls
+version: ${project.version}
+main: pluginsfix.bladecustomtituls.BladeCustomTituls
+api-version: "1.21"
+author: pluginsfix
+folia-supported: true
+softdepend: [LuckPerms, PlaceholderAPI]
+
+commands:
+  tituls:
+    description: Открыть меню титулов
+    aliases: [titles, titlemenu]
+    usage: /tituls
+  titul:
+    description: Информация о кастомных титулах
+    usage: /titul
+  titulsadmin:
+    description: Управление титулами игроков
+    aliases: [ta, titlesadmin]
+    permission: bladecustomtituls.admin
+    usage: /titulsadmin <give|take|set|clear|giveitem|reload>
+
+permissions:
+  bladecustomtituls.use:
+    description: Доступ к меню титулов
+    default: true
+  bladecustomtituls.create:
+    description: Право на создание кастомных титулов через меню
+    default: op
+  bladecustomtituls.admin:
+    description: Доступ к админ-командам титулов
+    default: op

@@ -1,0 +1,35 @@
+rarities:
+  CASE:
+    display: "&#00ADCCК&#00B8D9е&#00C3E6й&#00CDF2с&#00D8FFо&#00CAEEв&#00BBDDы&#00ADCCй"
+    order: 1
+    sort-group: 1
+  UNIQUE:
+    display: "&#C90CA9Уникальный"
+    order: 2
+    sort-group: 0
+  CUSTOM:
+    display: "&#CC1B1BК&#D91D1Dа&#E61F1Fс&#F22020т&#FF2222о&#F22020м&#E61F1Fн&#D91D1Dы&#CC1B1Bй"
+    order: 3
+    sort-group: 0
+
+titles:
+  "sigma":
+    type: CASE
+    name: "&#0192B9с&#01AEDCи&#00C9FFг&#01AEDCм&#0192B9а"
+    date: "28.02.2026"
+  "cheathunter":
+    type: CASE
+    name: "&#FF000AC&#FC0023h&#F9003Be&#F60054a&#F3006Ct&#F5005CH&#F7004Bu&#F9003Bn&#FB002Bt&#FD001Ae&#FF000Ar"
+    date: "31.12.2025"
+  "destroyed":
+    type: UNIQUE
+    name: "&#240087d&#2A009Ce&#2F00B0s&#3500C5t&#3A00D9r&#3500C5o&#2F00B0y&#2A009Ce&#240087d"
+    date: "20.04.2025"
+  "new_year":
+    type: UNIQUE
+    name: "&#C80000ɴ&#DA3D00ᴇ&#ED7B00ᴡ &#FFB800ʏ&#AABD0Bᴇ&#55C315ᴀ&#00C820ʀ"
+    date: "02.03.2025"
+  "blade_custom":
+    type: CUSTOM
+    name: "&#FF7000B&#FF8500l&#FF9900a&#FFAD00d&#FFC200e"
+    date: "08.12.2026"
